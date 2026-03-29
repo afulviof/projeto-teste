@@ -2,4 +2,4 @@
 
 ##  Projeto criado utilizando o github desktop
 
-Curso de GitHub
+Curso de GitHub - |Novo
